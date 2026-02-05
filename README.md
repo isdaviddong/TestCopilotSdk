@@ -20,6 +20,17 @@
 - **GitHub Copilot SDK**
 - **模型**: Claude Sonnet 4.5
 
+## 前置需求
+
+在執行本專案前，您需要：
+
+1. **安裝 GitHub Copilot CLI**
+   ```bash
+   # 使用 npm 安裝
+   npm install -g @githubnext/github-copilot-cli
+   ```
+> ⚠️ **注意**: 您必須擁有有效的 GitHub Copilot 訂閱才能使用此功能。
+
 ## 使用方法
 
 ### 執行程式
